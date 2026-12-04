@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=cover-fallback" />
   <link rel="stylesheet" href="assets/css/enhancements.css?v=ceramics-gallery" />
   <link rel="stylesheet" href="assets/css/stone-container.css?v=ceramics-gallery" />
 
@@ -161,9 +161,30 @@
     <section class="cover" id="top" aria-labelledby="cover-title">
       <div class="cover-copy">
         <p class="overline">Artist · Sculptor · Creative Fabricator · Educator</p>
-        <h1 id="cover-title" class="boundary-mark-heading" aria-label="The boundary is never just a line.">
-          <img src="assets/images/the-boundary-is-never-just-a-line.webp" alt="" width="1200" height="1280" fetchpriority="high" decoding="async" />
+        <h1 id="cover-title" class="boundary-mark-heading">
+          <img src="assets/images/the-boundary-is-never-just-a-line.webp?v=cover-fallback"
+               data-fallback-src="assets/images/the-boundary-is-never-just-a-line.png"
+               alt="The boundary is never just a line." width="1223" height="1286"
+               fetchpriority="high" decoding="async" />
         </h1>
+        <script>
+          (() => {
+            const heading = document.getElementById('cover-title');
+            const artwork = heading.querySelector('img');
+
+            const recoverArtwork = () => {
+              if (artwork.getAttribute('src') === artwork.dataset.fallbackSrc) {
+                heading.classList.add('is-text');
+                heading.textContent = artwork.alt;
+                return;
+              }
+              artwork.src = artwork.dataset.fallbackSrc;
+            };
+
+            artwork.addEventListener('error', recoverArtwork);
+            if (artwork.complete && artwork.naturalWidth === 0) recoverArtwork();
+          })();
+        </script>
         <p class="deck">I build objects, environments, and creative systems that make interior experience tangible—through sculpture, ceramics, mixed media, fabrication, and teaching.</p>
       </div>
 
