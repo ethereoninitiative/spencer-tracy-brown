@@ -5,7 +5,7 @@ This changelog records portfolio changes that are externally visible, structural
 ## 2026-12-04 — Compact ceramics gallery
 
 - Brought the commissioned lidded vessel, raku teapot, Stone Container, and a coral-and-yellow mug into one compact gallery in Selected Work.
-- Kept the Stone Container link, its six views, and the artist’s note. Each work opens in the page, with three new views of the mug.
+- Kept the Stone Container link, its six views, and the artist’s note. Each work opens in the page, with four views of the mug, including an overhead view of the interior glaze.
 - The mug photographs are AI-retouched versions of the artist’s originals and are labeled accordingly.
 
 ## 2026-11-06 — Luminous Threads unframed presentation (PR #39)
