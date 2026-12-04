@@ -1,18 +1,75 @@
-/* Stone Container R1: a restrained artwork study nested in Ceramics. */
-.stone-study {
+.work-grid > .ceramics-card:not(.large-card) {
   grid-column: 1 / -1;
-  grid-row: 3;
-  display: grid;
-  grid-template-columns: minmax(0,.84fr) minmax(0,1.16fr);
-  gap: clamp(1.5rem,3.8vw,3.4rem);
-  align-items: start;
-  width: 100%;
-  min-width: 0;
-  margin-top: clamp(2.5rem,4vw,4rem);
-  padding-top: clamp(1.3rem,2.6vw,2rem);
-  border-top: 1px solid var(--line-strong,#64574e);
-  scroll-margin-top: 10rem;
+  display: block;
+  scroll-margin-top: 7rem;
 }
+
+.ceramics-card > .work-meta {
+  padding-top: .35rem;
+}
+
+.ceramics-card > .work-meta p {
+  max-width: 43rem;
+}
+
+.ceramics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(.6rem, 2vw, 1.25rem);
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+}
+
+.ceramics-grid a {
+  display: grid;
+  gap: .55rem;
+  align-content: start;
+  min-height: 100%;
+  color: var(--ink);
+  font-size: .9rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration-color: var(--line-strong);
+}
+
+.ceramics-grid img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 6 / 5;
+  object-fit: cover;
+  border: 1px solid var(--line-strong);
+  background: #e8dfd3;
+}
+
+.ceramics-grid a:hover, .ceramics-grid a:focus-visible {
+  color: var(--cobalt);
+  text-decoration-color: currentColor;
+}
+
+.ceramics-detail {
+  display: none;
+  min-width: 0;
+  margin-top: clamp(1.25rem, 3vw, 2rem);
+  padding-top: clamp(1rem, 2vw, 1.5rem);
+  border-top: 1px solid var(--line-strong);
+  scroll-margin-top: 7rem;
+}
+
+.ceramics-detail:target {
+  display: grid;
+  grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr);
+  gap: clamp(1.25rem, 3.8vw, 3rem);
+  align-items: start;
+}
+
+.ceramics-photo-note {
+  color: var(--muted);
+  font-size: .78rem;
+}
+
+#coral-yellow-mug .stone-gallery-frame { aspect-ratio: 1; }
+
 .stone-study-copy, .stone-gallery { min-width: 0; }
 .stone-study-eyebrow {
   margin: 0 0 .85rem;
@@ -65,17 +122,17 @@
 .stone-study-note[open] summary span { transform: rotate(45deg); }
 .stone-study-note p { margin: .2rem 0 1rem; }
 .stone-study-note summary:focus-visible,
-.stone-study-permalink:focus-visible,
+.ceramics-return:focus-visible,
 .stone-gallery:focus-visible,
 .stone-gallery button:focus-visible {
   outline: 3px solid var(--cobalt,#123f78);
   outline-offset: 4px;
 }
-.stone-study-permalink {
+.ceramics-return {
   display: inline-block;
-  margin-top: .15rem;
+  padding: .4rem 0;
   color: var(--cobalt,#123f78);
-  font-size: .73rem;
+  font-size: .875rem;
   font-weight: 700;
   text-underline-offset: .23em;
 }
@@ -129,11 +186,12 @@
 .stone-gallery.is-enhanced .stone-gallery-hint { display: block; }
 .stone-gallery.is-enhanced .stone-gallery-viewport { touch-action: pan-y; }
 @media (max-width: 900px) {
-  .stone-study { grid-template-columns: 1fr; grid-row: auto; gap: 1.4rem; }
-  .stone-gallery { width: min(100%,29rem); }
+  .work-grid > .ceramics-card:not(.large-card), .ceramics-detail { scroll-margin-top: 7.5rem; }
+  .ceramics-detail:target { grid-template-columns: 1fr; }
+  .ceramics-detail > :is(.stone-gallery, .stone-gallery-frame) { width: min(100%, 29rem); }
 }
 @media (max-width: 560px) {
-  .stone-study { margin-top: 2.1rem; scroll-margin-top: 12rem; }
+  .ceramics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: .95rem; }
   .stone-study h4 { font-size: clamp(1.5rem,7vw,2rem); line-height: 1.32; }
   .stone-gallery { width: 100%; }
 }

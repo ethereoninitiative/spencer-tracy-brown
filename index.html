@@ -31,8 +31,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
-  <link rel="stylesheet" href="assets/css/enhancements.css?v=luminous-unframed-r2" />
-  <link rel="stylesheet" href="assets/css/stone-container.css?v=r1" />
+  <link rel="stylesheet" href="assets/css/enhancements.css?v=ceramics-gallery" />
+  <link rel="stylesheet" href="assets/css/stone-container.css?v=ceramics-gallery" />
 
   <script type="application/ld+json">
   {
@@ -299,25 +299,61 @@
           </div>
         </article>
 
-        <article class="work-card">
-          <figure class="art-figure work-art">
-            <div class="art-frame">
-              <img src="assets/portfolio-canon-r1/ceramics-lidded-vessel.webp" alt="Handmade lidded ceramic vessel with mottled blue and warm orange glaze" width="1086" height="1448" loading="lazy" decoding="async" />
-            </div>
-            <figcaption class="artwork-caption"><span class="artwork-title">Commissioned Lidded Vessel</span><span class="artwork-description">Commissioned ceramic vessel exploring altered form, layered glaze, and functional object-making.</span></figcaption>
-          </figure>
+        <article class="work-card ceramics-card" id="ceramics" aria-labelledby="ceramics-title" tabindex="-1">
           <div class="work-meta">
-            <p class="work-index">II</p>
-            <h3>Ceramics &amp; Material Studies</h3>
+            <h3 id="ceramics-title">Ceramics &amp; Material Studies</h3>
             <p>Clay as both object and record: built, altered, fired, glazed, scarred, repeated, and allowed to retain evidence of process.</p>
           </div>
-          <figure class="art-figure ceramics-supporting-art">
-            <div class="art-frame">
-              <img src="assets/images/Handcrafted-Teal-and-Forest-Green-Teapot.jpeg" alt="Handcrafted ceramic teapot with layered teal, forest green, turquoise, burgundy, and earthy glaze" loading="lazy" decoding="async" />
+          <ul class="ceramics-grid" aria-label="Ceramic works">
+            <li>
+              <a href="#lidded-vessel">
+                <img src="assets/portfolio-canon-r1/ceramics-lidded-vessel.webp" alt="" width="1086" height="1448" loading="lazy" decoding="async" />
+                <span>Commissioned Lidded Vessel</span>
+              </a>
+            </li>
+            <li>
+              <a href="#raku-teapot">
+                <img src="assets/images/Handcrafted-Teal-and-Forest-Green-Teapot.jpeg" alt="" width="1122" height="1402" loading="lazy" decoding="async" />
+                <span>Raku Teapot</span>
+              </a>
+            </li>
+            <li>
+              <a href="#stone-container">
+                <img src="assets/images/stone-container/01-angled-lead.jpg" alt="" width="890" height="1112" loading="lazy" decoding="async" />
+                <span>Stone Container</span>
+              </a>
+            </li>
+            <li>
+              <a href="#coral-yellow-mug">
+                <img src="assets/images/ceramic-mug/preview.webp" alt="" width="440" height="440" loading="lazy" decoding="async" />
+                <span>Coral and Yellow Mug</span>
+              </a>
+            </li>
+          </ul>
+
+          <section class="ceramics-detail stone-study" id="lidded-vessel" tabindex="-1" aria-labelledby="lidded-vessel-title">
+            <div class="stone-study-copy">
+              <h4 id="lidded-vessel-title">Commissioned Lidded Vessel</h4>
+              <p class="stone-study-summary">Commissioned ceramic vessel exploring altered form, layered glaze, and functional object-making.</p>
+              <a class="ceramics-return" href="#ceramics">Back to ceramics</a>
             </div>
-            <figcaption class="artwork-caption"><span class="artwork-title">Handcrafted Teal and Forest Green Teapot</span><span class="artwork-description">Raku-fired ceramic teapot demonstrating functional construction, surface variation, and glaze response.</span></figcaption>
-          </figure>
-          <section class="stone-study" id="stone-container" aria-labelledby="stone-container-title">
+            <div class="stone-gallery-frame">
+              <img src="assets/portfolio-canon-r1/ceramics-lidded-vessel.webp" alt="Handmade lidded ceramic vessel with mottled blue and warm orange glaze" width="1086" height="1448" loading="lazy" decoding="async" />
+            </div>
+          </section>
+
+          <section class="ceramics-detail stone-study" id="raku-teapot" tabindex="-1" aria-labelledby="raku-teapot-title">
+            <div class="stone-study-copy">
+              <h4 id="raku-teapot-title">Handcrafted Teal and Forest Green Teapot</h4>
+              <p class="stone-study-summary">Raku-fired ceramic teapot demonstrating functional construction, surface variation, and glaze response.</p>
+              <a class="ceramics-return" href="#ceramics">Back to ceramics</a>
+            </div>
+            <div class="stone-gallery-frame">
+              <img src="assets/images/Handcrafted-Teal-and-Forest-Green-Teapot.jpeg" alt="Handcrafted ceramic teapot with layered teal, forest green, turquoise, burgundy, and earthy glaze" width="1122" height="1402" loading="lazy" decoding="async" />
+            </div>
+          </section>
+
+          <section class="ceramics-detail stone-study" id="stone-container" tabindex="-1" aria-labelledby="stone-container-title">
             <div class="stone-study-copy">
               <p class="stone-study-eyebrow">Ceramic material study · c. 2024</p>
               <h4 id="stone-container-title">Stone Container: A White Surface Without Sunlight, Dark Blue, and a Little Yellowish Red</h4>
@@ -327,46 +363,46 @@
                 <summary>Artist's note <span aria-hidden="true">+</span></summary>
                 <p>I treated the vessel's undulating surface as an abstract canvas. The matte white establishes a ground for color; cobalt carries the visual weight, while small salmon-orange passages emerge as the form turns. The object remains functional, but each view becomes a different composition.</p>
               </details>
-              <a class="stone-study-permalink" href="#stone-container">Link to this artwork</a>
+              <a class="ceramics-return" href="#ceramics">Back to ceramics</a>
             </div>
             <div class="stone-gallery" data-stone-gallery tabindex="0" role="region" aria-roledescription="carousel" aria-label="Stone Container artwork views">
               <div class="stone-gallery-viewport" data-stone-viewport>
-              <figure class="stone-gallery-slide" data-stone-slide role="group" aria-roledescription="slide" aria-label="1 of 6">
-                <div class="stone-gallery-frame">
-                  <img src="assets/images/stone-container/01-angled-lead.jpg" alt="Three-quarter view of the gently flared ceramic vessel outdoors, showing the wavy form, exposed interior, and cobalt-blue glaze" width="890" height="1112" loading="lazy" decoding="async" />
-                </div>
-                <figcaption>Form · cobalt and interior</figcaption>
-              </figure>
-              <figure class="stone-gallery-slide" data-stone-slide role="group" aria-roledescription="slide" aria-label="2 of 6">
-                <div class="stone-gallery-frame">
-                  <img src="assets/images/stone-container/02-salmon-view.jpg" alt="Opposite side of the vessel showing subtle salmon-orange glaze marks on matte white" width="900" height="1125" loading="lazy" decoding="async" />
-                </div>
-                <figcaption>Salmon · opposite surface</figcaption>
-              </figure>
-              <figure class="stone-gallery-slide" data-stone-slide role="group" aria-roledescription="slide" aria-label="3 of 6">
-                <div class="stone-gallery-frame">
-                  <img src="assets/images/stone-container/03-cobalt-field.jpg" alt="Broad cobalt-blue field cascading across the rippled ceramic vessel wall" width="900" height="1125" loading="lazy" decoding="async" />
-                </div>
-                <figcaption>Cobalt · surface field</figcaption>
-              </figure>
-              <figure class="stone-gallery-slide" data-stone-slide role="group" aria-roledescription="slide" aria-label="4 of 6">
-                <div class="stone-gallery-frame">
-                  <img src="assets/images/stone-container/04-interior.jpg" alt="Top-down view of the ceramic vessel interior with fine cobalt and salmon-orange marks" width="1050" height="1312" loading="lazy" decoding="async" />
-                </div>
-                <figcaption>Interior · dispersed color</figcaption>
-              </figure>
-              <figure class="stone-gallery-slide" data-stone-slide role="group" aria-roledescription="slide" aria-label="5 of 6">
-                <div class="stone-gallery-frame">
-                  <img src="assets/images/stone-container/05-in-use.jpg" alt="Spencer Tracy Brown drinking from the handmade blue-and-white vessel, showing its scale and use" width="1152" height="1536" loading="lazy" decoding="async" />
-                </div>
-                <figcaption>In use · scale and encounter</figcaption>
-              </figure>
-              <figure class="stone-gallery-slide" data-stone-slide role="group" aria-roledescription="slide" aria-label="6 of 6">
-                <div class="stone-gallery-frame">
-                  <img src="assets/images/stone-container/06-in-use-spoon.jpg" alt="The handmade cobalt-and-white vessel in everyday use, holding amber liquid with a metal spoon resting above the rim" width="1000" height="1250" loading="lazy" decoding="async" />
-                </div>
-                <figcaption>In use · a quiet ritual</figcaption>
-              </figure>
+                <figure class="stone-gallery-slide" data-stone-slide role="group" aria-roledescription="slide" aria-label="1 of 6">
+                  <div class="stone-gallery-frame">
+                    <img src="assets/images/stone-container/01-angled-lead.jpg" alt="Three-quarter view of the gently flared ceramic vessel outdoors, showing the wavy form, exposed interior, and cobalt-blue glaze" width="890" height="1112" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption>Form · cobalt and interior</figcaption>
+                </figure>
+                <figure class="stone-gallery-slide" data-stone-slide role="group" aria-roledescription="slide" aria-label="2 of 6">
+                  <div class="stone-gallery-frame">
+                    <img src="assets/images/stone-container/02-salmon-view.jpg" alt="Opposite side of the vessel showing subtle salmon-orange glaze marks on matte white" width="900" height="1125" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption>Salmon · opposite surface</figcaption>
+                </figure>
+                <figure class="stone-gallery-slide" data-stone-slide role="group" aria-roledescription="slide" aria-label="3 of 6">
+                  <div class="stone-gallery-frame">
+                    <img src="assets/images/stone-container/03-cobalt-field.jpg" alt="Broad cobalt-blue field cascading across the rippled ceramic vessel wall" width="900" height="1125" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption>Cobalt · surface field</figcaption>
+                </figure>
+                <figure class="stone-gallery-slide" data-stone-slide role="group" aria-roledescription="slide" aria-label="4 of 6">
+                  <div class="stone-gallery-frame">
+                    <img src="assets/images/stone-container/04-interior.jpg" alt="Top-down view of the ceramic vessel interior with fine cobalt and salmon-orange marks" width="1050" height="1312" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption>Interior · dispersed color</figcaption>
+                </figure>
+                <figure class="stone-gallery-slide" data-stone-slide role="group" aria-roledescription="slide" aria-label="5 of 6">
+                  <div class="stone-gallery-frame">
+                    <img src="assets/images/stone-container/05-in-use.jpg" alt="Spencer Tracy Brown drinking from the handmade blue-and-white vessel, showing its scale and use" width="1152" height="1536" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption>In use · scale and encounter</figcaption>
+                </figure>
+                <figure class="stone-gallery-slide" data-stone-slide role="group" aria-roledescription="slide" aria-label="6 of 6">
+                  <div class="stone-gallery-frame">
+                    <img src="assets/images/stone-container/06-in-use-spoon.jpg" alt="The handmade cobalt-and-white vessel in everyday use, holding amber liquid with a metal spoon resting above the rim" width="1000" height="1250" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption>In use · a quiet ritual</figcaption>
+                </figure>
               </div>
               <div class="stone-gallery-controls" aria-label="Navigate artwork views">
                 <button type="button" data-stone-prev aria-label="Previous artwork view"><span aria-hidden="true">‹</span></button>
@@ -377,6 +413,42 @@
             </div>
           </section>
 
+          <section class="ceramics-detail stone-study" id="coral-yellow-mug" tabindex="-1" aria-labelledby="coral-yellow-mug-title">
+            <div class="stone-study-copy">
+              <h4 id="coral-yellow-mug-title">Coral and Yellow Mug</h4>
+              <p class="stone-study-summary">A flared rim and a broad loop handle frame a first pairing of coral-pink and butter-yellow glazes.</p>
+              <p class="ceramics-photo-note">Photographs retouched with AI.</p>
+              <a class="ceramics-return" href="#ceramics">Back to ceramics</a>
+            </div>
+            <div class="stone-gallery" data-stone-gallery tabindex="0" role="region" aria-roledescription="carousel" aria-label="Coral and Yellow Mug artwork views">
+              <div class="stone-gallery-viewport" data-stone-viewport>
+                <figure class="stone-gallery-slide" data-stone-slide role="group" aria-roledescription="slide" aria-label="1 of 3">
+                  <div class="stone-gallery-frame">
+                    <img src="assets/images/ceramic-mug/01-glaze-and-form.webp" alt="Close view of the flared mug with coral-pink glaze running over a yellow ground and pooling inside the loop handle" width="1120" height="1120" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption>Glaze and form</figcaption>
+                </figure>
+                <figure class="stone-gallery-slide" data-stone-slide role="group" aria-roledescription="slide" aria-label="2 of 3">
+                  <div class="stone-gallery-frame">
+                    <img src="assets/images/ceramic-mug/02-in-hand.webp" alt="The artist's hand holding the mug to show its scale and the shape of the handle" width="1033" height="1120" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption>In hand</figcaption>
+                </figure>
+                <figure class="stone-gallery-slide" data-stone-slide role="group" aria-roledescription="slide" aria-label="3 of 3">
+                  <div class="stone-gallery-frame">
+                    <img src="assets/images/ceramic-mug/03-pouring-tea.webp" alt="A stream of hot water entering the mug and showing the glazed interior" width="1024" height="1120" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption>Pouring tea</figcaption>
+                </figure>
+              </div>
+              <div class="stone-gallery-controls" aria-label="Navigate artwork views">
+                <button type="button" data-stone-prev aria-label="Previous artwork view"><span aria-hidden="true">‹</span></button>
+                <span class="stone-gallery-count" data-stone-count aria-live="polite">1 / 3</span>
+                <button type="button" data-stone-next aria-label="Next artwork view"><span aria-hidden="true">›</span></button>
+              </div>
+              <p class="stone-gallery-hint">Swipe or use the arrows to browse the photos.</p>
+            </div>
+          </section>
         </article>
 
         <article class="work-card">
@@ -560,6 +632,6 @@
 
   <script src="assets/js/studio-slideshow.js" defer></script>
   <script src="assets/js/art-magnifier.js" defer></script>
-  <script src="assets/js/stone-container.js?v=r1" defer></script>
+  <script src="assets/js/stone-container.js?v=ceramics-gallery" defer></script>
 </body>
 </html>
