@@ -2,6 +2,10 @@
 
 This changelog records portfolio changes that are externally visible, structurally meaningful, or important to repository continuity.
 
+## 2026-12-04 — Homepage headline image fallback
+
+- Gave the headline artwork a fresh URL. If the WebP cannot load, the page tries the original PNG and then displays a text heading.
+
 ## 2026-12-04 — Compact ceramics gallery
 
 - Brought the commissioned lidded vessel, raku teapot, Stone Container, and a coral-and-yellow mug into one compact gallery in Selected Work.
