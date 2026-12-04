@@ -2,6 +2,11 @@
 
 This changelog records portfolio changes that are externally visible, structurally meaningful, or important to repository continuity.
 
+## 2026-12-04 — Made Anew release
+
+- Updated the Creative Practice entry for the completed short film and embedded the official Swinging Lamp Studios upload with a direct YouTube link.
+- Added a direct portfolio link to the film entry and retained the on-set ceramics credit and production photographs in an expandable gallery.
+
 ## 2026-12-04 — Workshop image delivery
 
 - Added smaller JPEG copies of the five workshop photographs, with a retry to the original files if those copies fail. The four gallery photos start loading when the workshop opens.

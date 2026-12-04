@@ -363,6 +363,28 @@
   text-transform: uppercase;
 }
 .creative-practice-link:hover,.creative-practice-link:focus-visible { background: var(--ink); color: var(--paper); }
+.made-anew-media { min-width: 0; }
+.made-anew-player {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 2px solid var(--ink);
+  background: var(--ink);
+}
+.made-anew-production { margin-top: 1.15rem; }
+.made-anew-production summary {
+  width: fit-content;
+  padding: .45rem 0;
+  color: var(--cobalt);
+  cursor: pointer;
+  font-weight: 700;
+}
+.made-anew-production summary:focus-visible {
+  outline: 3px solid var(--cobalt);
+  outline-offset: 3px;
+}
+.made-anew-production[open] .made-anew-slideshow { margin-top: .6rem; }
 .made-anew-slideshow {
   position: relative;
   overflow: hidden;
