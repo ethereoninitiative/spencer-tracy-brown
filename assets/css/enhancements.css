@@ -71,29 +71,6 @@
   object-fit: cover;
 }
 
-/* Ceramics & Material Studies: stable semantic layout. */
-.ceramics-supporting-art {
-  position: static !important;
-  inset: auto !important;
-  float: none !important;
-  clear: both;
-  width: min(84%, 24rem);
-  margin: clamp(1.4rem, 2.2vw, 2rem) 0 0;
-}
-
-.ceramics-supporting-art .art-frame {
-  aspect-ratio: 4 / 5;
-  box-shadow: .42rem .42rem 0 rgba(23,20,19,.18);
-}
-
-.ceramics-supporting-art img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  background: #e8dfd3;
-}
-
 /* Mary Neubauer lineage is real document content; suppress the legacy pseudo-content. */
 .credential-strip::before,
 .credential-strip::after { content: none !important; display: none !important; }
@@ -211,37 +188,6 @@
 }
 
 @media (min-width: 901px) {
-  .work-grid > .work-card:not(.large-card):nth-child(2) {
-    grid-template-columns: minmax(18rem, .82fr) minmax(0, 1.18fr);
-    grid-template-rows: auto auto;
-    column-gap: clamp(1.8rem, 3vw, 2.8rem);
-    row-gap: 0;
-    align-items: start;
-  }
-
-  .work-grid > .work-card:not(.large-card):nth-child(2) > .work-meta {
-    grid-column: 1 !important;
-    grid-row: 1 !important;
-    padding-top: .35rem;
-    position: relative;
-    z-index: 2;
-  }
-
-  .work-grid > .work-card:not(.large-card):nth-child(2) > .work-art {
-    grid-column: 2 !important;
-    grid-row: 1 / span 2 !important;
-    align-self: start;
-  }
-
-  .work-grid > .work-card:not(.large-card):nth-child(2) > .ceramics-supporting-art {
-    grid-column: 1 !important;
-    grid-row: 2 !important;
-    justify-self: start;
-    align-self: start;
-    width: min(84%, 24rem);
-    margin-top: clamp(1.5rem, 2.4vw, 2.1rem);
-  }
-
   .work-card:nth-child(4) {
     grid-template-columns: minmax(18rem, .82fr) minmax(0, 1.18fr);
     grid-template-rows: auto;
@@ -287,10 +233,6 @@
     width: min(68%, 20rem);
   }
 
-  .ceramics-supporting-art {
-    width: min(76%, 22rem);
-  }
-
   .credential-lineage {
     grid-column: 1;
     grid-row: 1 / span 2;
@@ -323,11 +265,6 @@
 @media (max-width: 560px) {
   .sculpture-supporting-art {
     width: min(78%, 18rem);
-  }
-
-  .ceramics-supporting-art {
-    width: min(82%, 19rem);
-    margin-top: 1.25rem;
   }
 
   .fabrication-study-slideshow { width: min(72%, 16.5rem); }

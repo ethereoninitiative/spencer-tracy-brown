@@ -1,7 +1,5 @@
-/* Stone Container R1: manual artwork viewing, keyboard access, and touch gestures. */
-(() => {
-  const gallery = document.querySelector('[data-stone-gallery]');
-  if (!gallery) return;
+/* Manual ceramic artwork galleries support keyboard and touch navigation. */
+document.querySelectorAll('[data-stone-gallery]').forEach((gallery) => {
   const slides = Array.from(gallery.querySelectorAll('[data-stone-slide]'));
   const previous = gallery.querySelector('[data-stone-prev]');
   const next = gallery.querySelector('[data-stone-next]');
@@ -54,4 +52,4 @@
 
   show(0);
   gallery.classList.add('is-enhanced');
-})();
+});
