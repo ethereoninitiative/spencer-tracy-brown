@@ -2,6 +2,11 @@
 
 This changelog records portfolio changes that are externally visible, structurally meaningful, or important to repository continuity.
 
+## 2026-12-04 — Workshop image delivery
+
+- Added smaller JPEG copies of the five workshop photographs, with a retry to the original files if those copies fail. The four gallery photos start loading when the workshop opens.
+- Updated the Studio & Fabrication slideshow’s initial markup to use existing photograph paths.
+
 ## 2026-12-04 — Homepage headline image fallback
 
 - Gave the headline artwork a fresh URL. If the WebP cannot load, the page tries the original PNG and then displays a text heading.
